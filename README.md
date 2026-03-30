@@ -31,5 +31,3 @@
   <img src="https://img.shields.io/badge/Primary_Focus-On--Device_AI-111111?style=flat-square&labelColor=0B0F19" alt="Primary Focus" />
   <img src="https://img.shields.io/badge/Experience-7%2B_Years-1F2937?style=flat-square&labelColor=0B0F19" alt="Experience" />
 
----
-
